@@ -1,0 +1,40 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "endTime": 20.6,
+      "title": "Intro"
+    },
+    {
+      "startTime": 20.6,
+      "endTime": 323.2,
+      "title": "Andric: The Price of Peace"
+    },
+    {
+      "startTime": 323.2,
+      "endTime": 568.6,
+      "title": "Parzelle: Beggars Can't Be Choosers"
+    },
+    {
+      "startTime": 568.6,
+      "endTime": 839.8,
+      "title": "Rip Willink: Not All That Burns"
+    },
+    {
+      "startTime": 839.8,
+      "endTime": 1161.2,
+      "title": "Tym Hayduke: The Stone Was Already Talking"
+    },
+    {
+      "startTime": 1161.2,
+      "endTime": 1433.2,
+      "title": "Ghoulsbie: Proof of Demise"
+    },
+    {
+      "startTime": 1433.2,
+      "endTime": 1464.9,
+      "title": "Outro"
+    }
+  ]
+}

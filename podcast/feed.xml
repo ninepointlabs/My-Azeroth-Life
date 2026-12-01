@@ -20,7 +20,47 @@
 <podcast:valueRecipient name="Tim Apple" type="lnaddress" address="plebone@rizful.com" split="100"/>
 </podcast:value>
 <generator>folderblog 0.2.11</generator>
-<lastBuildDate>Mon, 23 Nov 2026 20:29:37 -0600</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 20:19:04 -0600</lastBuildDate>
+<item>
+<title>A Skinny Elf, a Burned Note and a Basket</title>
+<link>https://myazerothlife.com/podcast/a-skinny-elf-a-burned-note-and-a-basket/</link>
+<guid isPermaLink="false">4c6e368d-f933-4537-8711-6bc225a976ba</guid>
+<pubDate>Mon, 30 Nov 2026 20:19:04 -0600</pubDate>
+<description><![CDATA[<p>From World of Warcraft Forever. Andric finally hands Gryan Stoutmantle the letter and gets a kill list back. Parzelle is welcomed to Westfall as a skinny elf. Rip Willink pockets a half-burned riddle and dies twice to murlocs. A new face, Tym Hayduke, a dwarf miner who listens to the stone, becomes a shaman in the snows of Dun Morogh. And Forsaken Ghoulsbie brings an old woman six sticks of firewood and keeps the basket.</p>
+]]></description>
+<content:encoded><![CDATA[<p><strong>Game version: World of Warcraft Forever</strong></p>
+<p>Highlights from this week’s Forever posts, told by five chroniclers. Andric, Tim Apple’s Human Priest and Forever main, goes first, followed by Parzelle Starfall, Rip Willink, Tym Hayduke, a Dwarf Shaman making his first appearance on the show, and Forsaken Ghoulsbie.</p>
+<p>Chapters:</p>
+<ol>
+<li>Intro</li>
+<li>Andric: The Price of Peace</li>
+<li>Parzelle: Beggars Can’t Be Choosers</li>
+<li>Rip Willink: Not All That Burns</li>
+<li>Tym Hayduke: The Stone Was Already Talking</li>
+<li>Ghoulsbie: Proof of Demise</li>
+<li>Outro</li>
+</ol>
+<p>Read the original posts:</p>
+<ul>
+<li><a href="https://myazerothlife.com/2026/11/andric-sentinel-hill/">The Price of Peace on Sentinel Hill</a></li>
+<li><a href="https://myazerothlife.com/2026/11/parzelle-manaweave-robe/">Beggars Can’t Be Choosers</a></li>
+<li><a href="https://myazerothlife.com/2026/11/rip-alexston-farmstead/">Not All That Burns</a></li>
+<li><a href="https://myazerothlife.com/2026/11/tym-grizzled-den/">The Stone Was Already Talking</a></li>
+<li><a href="https://myazerothlife.com/2026/11/ghoulsbie-scarlet-tower/">Proof of Demise</a></li>
+</ul>
+<p>The narrators’ voices, music and sound were made with ElevenLabs.</p>
+]]></content:encoded>
+<enclosure url="https://op3.dev/e,pg=82ff3125-1e58-5fd4-b838-6c308e4ce99f/pub-3c96fe5b6e2f449f8d5085bdd59db5f7.r2.dev/My-Azeroth-Life/a-skinny-elf-a-burned-note-and-a-basket-a6ea6858.mp3" length="17580123" type="audio/mpeg"/>
+<itunes:duration>1465</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<itunes:season>1</itunes:season>
+<podcast:season>1</podcast:season>
+<itunes:episode>10</itunes:episode>
+<podcast:episode>10</podcast:episode>
+<podcast:chapters url="https://myazerothlife.com/podcast/a-skinny-elf-a-burned-note-and-a-basket/chapters.json" type="application/json+chapters"/>
+<podcast:person role="host">Tim Apple</podcast:person>
+</item>
 <item>
 <title>A Claw, a Spellbook and a Very Busy Horse</title>
 <link>https://myazerothlife.com/podcast/a-claw-a-spellbook-and-a-very-busy-horse/</link>
