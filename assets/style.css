@@ -643,3 +643,131 @@ main { padding-top: 26px; }
 /* An addon that has a class guide on this site links to it. */
 .addon-guide { margin-top: 8px !important; padding-top: 6px; border-top: 1px dotted rgba(58, 42, 21, 0.55); font: 700 0.78rem var(--display); letter-spacing: 0.12em; text-transform: uppercase; }
 .addon-guide a { color: var(--accent-2); }
+
+/* --- Talent trees (theme/_macros/talent-tree.html) ------------------------
+   Text tiles on an 11 x 4 grid (only the rows in use are drawn), arrows in an SVG
+   layer with 100 x ROW_H units per cell; the macro sets the grid's aspect ratio to match.
+   Tile inset: margin 6% here = INSET 6 in the macro. Colours follow the edition. */
+
+.tt-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+.tt-key {
+  margin: 1.4em 0 1.2em;
+  padding: 10px 16px;
+  border: 1px solid rgba(58, 42, 21, 0.45);
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 0.95rem;
+}
+.tt-key-title { margin: 0 0 4px !important; font: 700 0.75rem var(--display); letter-spacing: 0.14em; text-transform: uppercase; }
+.tt-key ul { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 0; padding: 0; list-style: none; }
+.tt-key li { margin: 0; display: flex; align-items: center; gap: 6px; }
+.tt-key-tile { display: inline-block; width: 18px; height: 18px; border-radius: 3px; }
+.tt-key-medal { color: var(--accent-2); font-size: 1rem; line-height: 1; }
+.tt-key-arrow { color: var(--accent); font-weight: 700; }
+.tt-key-note { margin: 6px 0 0 !important; font: italic 0.9rem var(--headline); color: var(--print-soft); }
+
+.tt { margin: 1.4em 0 2em; padding: 12px 0 0; border-top: 3px double var(--rule); break-inside: avoid; }
+.tt-cap { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 12px; margin-bottom: 8px; }
+.tt-cap-name { font: 1.25rem/1.2 var(--headline); }
+.tt-cap-split { font: 700 0.75rem var(--display); letter-spacing: 0.12em; text-transform: uppercase; color: var(--print-soft); }
+
+.tt-trees { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+/* From 1248px the sheet is at its full 1200px and the guide column has about 41px spare
+   on each side of the 760px article: the trees use 40px of it for wider tiles. */
+@media (min-width: 1248px) { .guide-article .tt-trees { margin-inline: -40px; } }
+.tt-tree { min-width: 0; }
+.tt-tree-name {
+  display: flex; justify-content: space-between; align-items: baseline;
+  margin: 0 0 4px !important; padding-bottom: 2px;
+  border-bottom: 1px solid rgba(58, 42, 21, 0.45);
+  font: 700 0.78rem var(--display); letter-spacing: 0.12em; text-transform: uppercase;
+}
+.tt-tree-points { font: 700 1rem var(--display); color: var(--accent-2); }
+.tt-tree-empty .tt-tree-points { color: var(--print-soft); }
+
+.tt-grid { position: relative; }
+.tt-arrows { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.tt-arrow line, .tt-arrow polyline { fill: none; stroke-width: 5; stroke-linecap: round; }
+.tt-arrow.tt-on line, .tt-arrow.tt-on polyline { stroke: var(--accent); }
+.tt-arrow.tt-on polygon { fill: var(--accent); }
+.tt-arrow.tt-off line, .tt-arrow.tt-off polyline { stroke: var(--paper-edge); stroke-dasharray: 8 7; }
+.tt-arrow.tt-off polygon { fill: var(--paper-edge); }
+
+.content .tt-list {
+  position: absolute; inset: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(var(--rows), minmax(0, 1fr));
+  margin: 0; padding: 0; list-style: none;
+}
+.content .tt-tile {
+  position: relative;
+  margin: 6%;
+  min-width: 0; min-height: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+  padding: 3px 1px 0.55em;
+  overflow: visible;
+  border-radius: 4px;
+  text-align: center;
+  line-height: 1.05;
+  color: var(--print);
+}
+.tt-ini { font: 700 0.82rem/1 var(--display); letter-spacing: 0.02em; }
+.tt-name { margin-top: 2px; font: 0.57rem/1.08 var(--body); letter-spacing: -0.01em; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: anywhere; }
+.tt-name.tt-long { font-size: 0.52rem; }
+/* Rank and medal sit on the tile's bottom edge, as in the game, leaving the tile to the name. */
+.tt-rank {
+  position: absolute; right: -3px; bottom: -0.55em;
+  padding: 0 3px;
+  border-radius: 3px;
+  font: 700 0.62rem/1.35 var(--display);
+}
+.tt-medal { position: absolute; left: -3px; bottom: -0.6em; padding: 0 2px; border-radius: 3px; background: var(--paper); font-size: 0.7rem; line-height: 1.3; color: var(--accent-2); }
+
+/* Every rank taken: gold frame. */
+.tt-full, .tt-key-tile.tt-full {
+  background: color-mix(in srgb, var(--gold-2) 30%, var(--paper));
+  border: 2px solid var(--gold-2);
+  box-shadow: 0 0 0 1px var(--bronze-dark), 0 2px 4px rgba(58, 42, 21, 0.35);
+}
+.tt-full .tt-rank { background: var(--bronze-dark); color: var(--gold); }
+/* Some ranks: filled with the edition colour. */
+.tt-part, .tt-key-tile.tt-part {
+  background: color-mix(in srgb, var(--accent) 22%, var(--paper));
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 0 1px var(--accent-2);
+}
+.tt-part .tt-rank { background: var(--accent-2); color: #fff; }
+/* Not taken: faded, dashed. */
+.tt-none, .tt-key-tile.tt-none {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px dashed var(--paper-edge);
+  color: var(--print-soft);
+}
+.content .tt-none { opacity: 0.62; }
+.tt-none .tt-medal { color: var(--print-soft); }
+.tt-none .tt-rank { background: var(--paper); border: 1px dashed var(--paper-edge); line-height: 1.2; }
+
+@media (max-width: 760px) {
+  .tt-trees { grid-template-columns: minmax(0, 1fr); gap: 18px; max-width: 420px; margin-inline: auto; }
+  /* A tree with no points is only its header line on a phone; the tiles are all faded anyway. */
+  .tt-tree-empty .tt-grid { display: none; }
+  .tt-ini { font-size: 1rem; }
+  .tt-name { font-size: 0.7rem; }
+  .tt-name.tt-long { font-size: 0.64rem; }
+  .tt-rank { font-size: 0.72rem; }
+  .tt-medal { font-size: 0.85rem; }
+}
+
+@media print {
+  .tt, .tt-key { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .tt-trees { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; gap: 10px; }
+  .tt-tree-name { font-size: 0.6rem; }
+  .tt-ini { font-size: 0.62rem; }
+  .tt-name { font-size: 0.5rem; }
+  .tt-rank { font-size: 0.5rem; }
+  .content .tt-none { opacity: 1; color: #777; border-color: #bbb; background: none; }
+  .tt-source a { text-decoration: none; }
+  .tt-source a::after { content: " (icy-veins.com)"; }
+}
+.tt-source { margin: 8px 0 0 !important; font: italic 0.85rem/1.4 var(--headline); color: var(--print-soft); }
