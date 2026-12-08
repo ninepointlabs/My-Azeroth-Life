@@ -1,0 +1,50 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "endTime": 20.6,
+      "title": "Intro"
+    },
+    {
+      "startTime": 20.6,
+      "endTime": 277.4,
+      "title": "Tazu: Be Brief"
+    },
+    {
+      "startTime": 277.4,
+      "endTime": 595.0,
+      "title": "Elaria Duskbough: The Dream Can Wait"
+    },
+    {
+      "startTime": 595.0,
+      "endTime": 839.2,
+      "title": "Cudsong Brothers: Two Brothers, One Gate"
+    },
+    {
+      "startTime": 839.2,
+      "endTime": 1137.8,
+      "title": "Pau: Strong in the Skysight"
+    },
+    {
+      "startTime": 1137.8,
+      "endTime": 1305.6,
+      "title": "Tym Hayduke: One Cog Short"
+    },
+    {
+      "startTime": 1305.6,
+      "endTime": 1526.1,
+      "title": "Parzelle: The Long Way Round"
+    },
+    {
+      "startTime": 1526.1,
+      "endTime": 1822.0,
+      "title": "Rip Willink: The Thane Rests, the Dirgehammer Doesn't"
+    },
+    {
+      "startTime": 1822.0,
+      "endTime": 1853.8,
+      "title": "Outro"
+    }
+  ]
+}

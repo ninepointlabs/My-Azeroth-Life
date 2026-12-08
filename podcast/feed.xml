@@ -20,7 +20,52 @@
 <podcast:valueRecipient name="Tim Apple" type="lnaddress" address="plebone@rizful.com" split="100"/>
 </podcast:value>
 <generator>folderblog 0.2.11</generator>
-<lastBuildDate>Mon, 30 Nov 2026 20:19:04 -0600</lastBuildDate>
+<lastBuildDate>Mon, 7 Dec 2026 20:16:10 -0600</lastBuildDate>
+<item>
+<title>A Torch, a Bear and Farsen&#39;s Regards</title>
+<link>https://myazerothlife.com/podcast/a-torch-a-bear-and-farsens-regards/</link>
+<guid isPermaLink="false">87d29c8e-1c50-45b8-b57f-e0bd5625c8e8</guid>
+<pubDate>Mon, 7 Dec 2026 20:16:10 -0600</pubDate>
+<description><![CDATA[<p>From World of Warcraft Forever. Tazu is told to be brief and carries a sacred fire down a mountain. A new face, Elaria Duskbough, a night elf druid who won’t wait for the Emerald Dream, comes home with a bear inside her. The Cudsong brothers Moonhoof and Bullseye start over at Camp Narache. Another new face, Pau, a Skyborne refugee who picked up a sword instead of the wind, goes undercover in a wind cult. Tym Hayduke dies one cog short on the Gnomeregan road. Parzelle takes the very long way round to a vulture. Rip Willink and four strangers learn what lives under Ironforge.</p>
+]]></description>
+<content:encoded><![CDATA[<p><strong>Game version: World of Warcraft Forever</strong></p>
+<p>Highlights from this week’s Forever posts, told by seven chroniclers. Tazu goes first, followed by Elaria Duskbough, a Night Elf Druid making her first appearance on the show, the Cudsong brothers Moonhoof and Bullseye, Pau, a Windshaper Skyborne Warrior making her first appearance on the show, Tym Hayduke, Parzelle Starfall, and Rip Willink.</p>
+<p>Chapters:</p>
+<ol>
+<li>Intro</li>
+<li>Tazu: Be Brief</li>
+<li>Elaria Duskbough: The Dream Can Wait</li>
+<li>Cudsong Brothers: Two Brothers, One Gate</li>
+<li>Pau: Strong in the Skysight</li>
+<li>Tym Hayduke: One Cog Short</li>
+<li>Parzelle: The Long Way Round</li>
+<li>Rip Willink: The Thane Rests, the Dirgehammer Doesn’t</li>
+<li>Outro</li>
+</ol>
+<p>Read the original posts:</p>
+<ul>
+<li><a href="https://myazerothlife.com/2026/12/tazu-razor-hill/">Be Brief</a></li>
+<li><a href="https://myazerothlife.com/2026/12/elaria-shadowglen/">The Dream Can Wait</a></li>
+<li><a href="https://myazerothlife.com/2026/12/cudsong-bloodhoof-village/">Two Brothers, One Gate</a></li>
+<li><a href="https://myazerothlife.com/2026/12/pau-zephras-isle/">Strong in the Skysight</a></li>
+<li><a href="https://myazerothlife.com/2026/12/tym-gnomeregan-road/">One Cog Short</a></li>
+<li><a href="https://myazerothlife.com/2026/12/parzelle-dalaran-skycutter/">The Long Way Round</a></li>
+<li><a href="https://myazerothlife.com/2026/12/rip-tundrid-hills/">Thick as Cockroaches</a></li>
+<li><a href="https://myazerothlife.com/2026/12/rip-hall-of-thanes/">The Thane Rests, the Dirgehammer Doesn’t</a></li>
+</ul>
+<p>The narrators’ voices, music and sound were made with ElevenLabs.</p>
+]]></content:encoded>
+<enclosure url="https://op3.dev/e,pg=82ff3125-1e58-5fd4-b838-6c308e4ce99f/pub-3c96fe5b6e2f449f8d5085bdd59db5f7.r2.dev/My-Azeroth-Life/a-torch-a-bear-and-farsens-regards-99eca32a.mp3" length="22246924" type="audio/mpeg"/>
+<itunes:duration>1854</itunes:duration>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<itunes:season>1</itunes:season>
+<podcast:season>1</podcast:season>
+<itunes:episode>11</itunes:episode>
+<podcast:episode>11</podcast:episode>
+<podcast:chapters url="https://myazerothlife.com/podcast/a-torch-a-bear-and-farsens-regards/chapters.json" type="application/json+chapters"/>
+<podcast:person role="host">Tim Apple</podcast:person>
+</item>
 <item>
 <title>A Skinny Elf, a Burned Note and a Basket</title>
 <link>https://myazerothlife.com/podcast/a-skinny-elf-a-burned-note-and-a-basket/</link>
