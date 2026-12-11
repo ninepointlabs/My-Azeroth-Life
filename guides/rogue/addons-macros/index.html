@@ -133,22 +133,24 @@
       <h2 id="forever-rogue">Forever Rogue</h2>
 <p>Forever Rogue is the Rogue companion addon from Nine Point Labs, the publisher of this paper. It is free and open source (MIT), works for every Rogue race and both factions, and is built for World of Warcraft: Forever only.</p>
 <ul>
-<li><strong>Slash command:</strong> <code>/frogue</code> (the only one). <code>/frogue pins</code> toggles its minimap pins.</li>
+<li><strong>Slash command:</strong> <code>/frogue</code> (the only one).</li>
 <li><strong>Install on Linux:</strong> <code>omaforge install -c forever github:ninepointlabs/forever-rogue</code>, and <code>omaforge update -c forever</code> for later versions. Anywhere else, take the zip from GitHub Releases and unzip it so the folder is <code>Interface/AddOns/ForeverRogue</code> inside your <code>_forever_</code> game folder, then <code>/reload</code>.</li>
-<li><strong>Links:</strong> <a href="https://github.com/ninepointlabs/forever-rogue">GitHub</a> and the <a href="/addons/">Addons page</a>. The current release is v0.1.2 (20 November), and its README calls it early in-game testing.</li>
+<li><strong>Links:</strong> <a href="https://github.com/ninepointlabs/forever-rogue">GitHub</a> and the <a href="/addons/">Addons page</a>. The current release is v0.2.0 (10 December). Our <a href="/2026/12/forever-rogue-0-2/">post on 0.2</a> explains what changed.</li>
 </ul>
-<p>What it does, from its README:</p>
+<p>Version 0.2 keeps only what a Rogue uses while playing, and every feature has its own on/off switch in <em>Settings &gt; Features</em>. What it does, from its README:</p>
 <ul>
-<li><strong>Pockets and Locks.</strong> A log of every Pick Pocket (coin, items, junkbox tier, mob, zone and time), with session, day and lifetime totals and pickpockets per hour; your best targets next to community data, marked unconfirmed where samples are small; the boxes in your bags and bank and whether you can open them; your Lockpicking skill against its cap and the next step of the route.</li>
+<li><strong>Rogue HUD.</strong> Energy, combo points, Slice and Dice and your other buffs, your cooldowns and a next-ability hint.</li>
+<li><strong>Poisons.</strong> What is on each weapon (poison and stone together), with time and charges left, your stock and a suggested poison per hand.</li>
+<li><strong>A small Rogue bar</strong> with a Pick Lock button (uses the next box you can open), main-hand and off-hand poison buttons, reagent counts and a pockets-this-session counter. Keys are optional and unbound.</li>
+<li><strong>A Supplies bar</strong> with your best healing potion, food, buff food, bandage, Thistle Tea, and sharpening stone or weightstone.</li>
+<li><strong>Reminders</strong> for missing or fading poisons (by time or charges), low reagents, low Flash Powder, no Thieves’ Tools and your next class quest. They stay quiet in combat, when you are dead and on a flight path.</li>
+<li><strong>Pockets and Locks.</strong> A log of every Pick Pocket (coin, items, junkbox tier, mob and zone), with session, day and lifetime totals; your best targets next to community data; the boxes in your bags and bank with their value; your Lockpicking skill and the next place to train it.</li>
 <li><strong>Minimap pins</strong> for pickpocket spots near your level, open world only.</li>
-<li><strong>Poisons.</strong> What is on each weapon (poison and stone together), your stock, and a suggested poison per hand.</li>
-<li><strong>A small Rogue bar</strong> with a Pick Lock button (casts Pick Lock and uses the next box you can open), main-hand and off-hand poison buttons, reagent counts and a pockets-this-session counter. Keys are optional and unbound.</li>
-<li><strong>Rotation help</strong> for Assassination, Combat and Subtlety, with Energy and combo point readouts and cooldowns.</li>
-<li><strong>Gear, bags, leveling, class quests for your race and faction, weapon skills and trainers, riding, talents</strong> (the Icy Veins builds decoded onto Forever’s trees), <strong>gold</strong>, <strong>PvP</strong> and a <strong>Learn the Rogue</strong> section.</li>
+<li><strong>Upgrade tips</strong> on item tooltips, a glow when an upgrade lands in your bags, and a note at level up when your trainer has new spells.</li>
 </ul>
-<p>Its default plan is to level as Combat and, at 40, dual spec Combat and Subtlety, which matches the <a href="/guides/rogue/leveling/">leveling page</a>.</p>
+<p>The rotation, gear, leveling, talents, gold, PvP and Learn the Rogue screens moved out of the addon in 0.2. That material lives in this guide now. Its default plan is still to level as Combat and, at 40, dual spec Combat and Subtlety, which matches the <a href="/guides/rogue/leveling/">leveling page</a>.</p>
 <p>What it cannot do, in the README’s words: Forever gives addons no combat log, other units’ health, casts and auras are secret in combat, and inside instances creature names are secret too, so dungeon pickpockets are logged as “unknown mob” in that zone.</p>
-<p>Forever Rogue’s data was last checked on 19 November; this guide was checked on 3 December, so where the two differ, the guide is newer. In particular, the addon’s class quest levels and its Icy Veins builds may predate the changes noted on our <a href="/guides/rogue/class-quests/">class quests</a> and <a href="/guides/rogue/talent-builds/">talent builds</a> pages.</p>
+<p>Where the addon and this guide differ, the guide is newer: it is checked against Blizzard’s hotfix notes every week. In particular, check the addon’s class quest levels against our <a href="/guides/rogue/class-quests/">class quests</a> page.</p>
 <h2 id="other-addons">Other addons</h2>
 <table><thead><tr><th>Addon</th><th>What it is for</th></tr></thead><tbody>
 <tr><td>The Terminal List (<code>/tlist</code>)</td><td>Nine Point Labs. A personal watch list for players who crossed you, good for open-world PvP. See the <a href="/addons/">Addons page</a></td></tr>
@@ -200,7 +202,7 @@
 /cast Vanish
 </code></pre>
 <p>Also worth binding, with no macro, are Evasion, Sprint, Kick and Gouge, because those are the keys you will want in a hurry. We have not tested these macros in the Forever client; try each one before you trust it.</p>
-<p><em>Sources: Forever Rogue’s README and GitHub release page, Method’s Rogue interface, addons and macros pages and Rogue leveling guide, and Skill Capped’s Forever Subtlety Rogue PvP guide and macros page, read and checked on 3 December 2026. Forever changes every week. Anything marked unconfirmed has not been seen in the game or on a second source. Part of the <a href="/guides/rogue/">Rogue guide</a>.</em></p>
+<p><em>Sources: Forever Rogue’s README and GitHub release page (updated for v0.2.0 on 11 December 2026), Method’s Rogue interface, addons and macros pages and Rogue leveling guide, and Skill Capped’s Forever Subtlety Rogue PvP guide and macros page, read and checked on 3 December 2026. Forever changes every week. Anything marked unconfirmed has not been seen in the game or on a second source. Part of the <a href="/guides/rogue/">Rogue guide</a>.</em></p>
 
     </div>
 
