@@ -7,7 +7,76 @@
 <language>en</language>
 <atom:link href="https://myazerothlife.com/feed.xml" rel="self" type="application/rss+xml"/>
 <generator>folderblog 0.2.11</generator>
-<lastBuildDate>Fri, 11 Dec 2026 09:12:55 -0600</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:04:56 -0600</lastBuildDate>
+<item>
+<title>Forever Rogue 0.2: smaller, with a switch for everything</title>
+<link>https://myazerothlife.com/2026/12/forever-rogue-0-2/</link>
+<guid isPermaLink="true">https://myazerothlife.com/2026/12/forever-rogue-0-2/</guid>
+<pubDate>Fri, 11 Dec 2026 13:04:56 -0600</pubDate>
+<dc:creator>Tim Apple</dc:creator>
+<category>wow</category>
+<category>Forever</category>
+<category>addon</category>
+<category>rogue</category>
+<category>rip</category>
+<description><![CDATA[<p><a href="https://github.com/ninepointlabs/forever-rogue">Forever Rogue</a>, the free Rogue companion for World of Warcraft: Forever, just reached <strong>0.2.0</strong>. The first version tried to do everything. This one keeps only what a Rogue uses while playing, gives every feature its own on/off switch, and adds a Supplies bar. It’s less than half its old size.</p>
+]]></description>
+<content:encoded><![CDATA[<p><a href="https://github.com/ninepointlabs/forever-rogue">Forever Rogue</a>, the free Rogue companion for World of Warcraft: Forever, just reached <strong>0.2.0</strong>. The first version tried to do everything. This one keeps only what a Rogue uses while playing, gives every feature its own on/off switch, and adds a Supplies bar. It’s less than half its old size.</p>
+<h2 id="what-stayed">What stayed</h2>
+<ul>
+<li><strong>Rogue HUD:</strong> energy, combo points, your buffs and cooldowns, and a hint for your next ability.</li>
+<li><strong>Poisons:</strong> what’s on each weapon with the time and charges left, plus a button per hand that applies the suggested poison.</li>
+<li><strong>Pick Lock button</strong>, reagent counts on the Rogue bar, and <strong>Boxes and Lockpicking</strong>, with what your boxes are worth and where to train next.</li>
+<li><strong>Pick Pocket log</strong> with session, day and lifetime totals, and minimap pins for good pickpocket spots near your level.</li>
+<li>A note at level up when your trainer has new spells, and upgrade tips on item tooltips with a glow when an upgrade lands in your bags.</li>
+</ul>
+<h2 id="whats-new">What’s new</h2>
+<ul>
+<li><strong>Supplies bar:</strong> your best healing potion, food, buff food, bandage, Thistle Tea, and sharpening stone or weightstone. Left-click a stone for the main hand, right-click for the off hand.</li>
+<li><strong>Poison reminders on charges too,</strong> not just time. By default it warns at 5 minutes or 15 charges, and you can change both.</li>
+<li><strong>A low Flash Powder warning.</strong></li>
+<li><strong>Quieter reminders:</strong> nothing nags you while you’re dead or on a flight path.</li>
+</ul>
+<h2 id="a-switch-for-everything">A switch for everything</h2>
+<p>Every feature can be turned off in <em>Settings &gt; Features</em>. Off really means off: no frames, no events, no reminders.</p>
+<h2 id="what-moved-out">What moved out</h2>
+<p>The Rotation, Gear, PvP, Leveling, Talents, Gold, Learn the Rogue and What’s new screens are gone from the addon. That kind of reading belongs on a web page, not in your game window, and our <a href="https://myazerothlife.com/guides/rogue/">Rogue guide</a> covers it. Class quests now live under <em>Settings &gt; Reminders</em>. Your settings, your Pick Pocket log and your lifetime totals all carry over.</p>
+<h2 id="get-it">Get it</h2>
+<p>On Linux, <a href="https://omaforge.myazerothlife.com/">OmaForge</a> picks up the update with <code>omaforge update -c forever</code>, or installs it fresh:</p>
+<pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">omaforge</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> install<span class="hl-variable hl-parameter hl-option hl-shell"><span class="hl-punctuation hl-definition hl-parameter hl-shell"> -</span>c</span> forever github:ninepointlabs/forever-rogue</span>
+</span></code></pre>
+<p>On any other system, download the zip from the <a href="https://github.com/ninepointlabs/forever-rogue/releases/tag/v0.2.0">v0.2.0 release</a> and unzip it so the folder is <code>_forever_/Interface/AddOns/ForeverRogue</code>, then type <code>/reload</code> and <code>/frogue</code>. It’s for WoW Forever only and works for every Rogue race on both factions. The source is <a href="https://github.com/ninepointlabs/forever-rogue">on GitHub</a>. It’s an unofficial fan project, not affiliated with or endorsed by Blizzard. Questions go to help@ninepointlabs.com.</p>
+]]></content:encoded>
+</item>
+<item>
+<title>OmaForge 0.3: a Downloads tab, CurseForge import and rollback</title>
+<link>https://myazerothlife.com/2026/12/omaforge-0-3/</link>
+<guid isPermaLink="true">https://myazerothlife.com/2026/12/omaforge-0-3/</guid>
+<pubDate>Fri, 11 Dec 2026 13:04:56 -0600</pubDate>
+<dc:creator>Tim Apple</dc:creator>
+<category>wow</category>
+<category>addon</category>
+<category>omaforge</category>
+<category>linux</category>
+<description><![CDATA[<p><a href="https://omaforge.myazerothlife.com/">OmaForge</a>, the free WoW addon manager for Linux, just reached <strong>0.3.0</strong>. This release is about the addons you already have: zips sitting in your Downloads folder, addons the CurseForge app put on another machine, and updates you wish you hadn’t taken.</p>
+]]></description>
+<content:encoded><![CDATA[<p><a href="https://omaforge.myazerothlife.com/">OmaForge</a>, the free WoW addon manager for Linux, just reached <strong>0.3.0</strong>. This release is about the addons you already have: zips sitting in your Downloads folder, addons the CurseForge app put on another machine, and updates you wish you hadn’t taken.</p>
+<h2 id="a-downloads-tab">A Downloads tab</h2>
+<p>There’s a new <strong>Downloads</strong> tab (Ctrl+6). It lists the addon zips in your Downloads folder, or any folder you pick in Settings, and shows a count of the ones you haven’t installed yet. Each row tells you which addon it is, how its version compares with the one you have, and which game versions it fits. One click installs it into the client you choose.</p>
+<p>You can also drop a zip anywhere on the window to install it. If the zip was built for a different game version, OmaForge asks first. It only reads the zip. It never moves, renames or deletes it.</p>
+<h2 id="import-from-the-curseforge-app">Import from the CurseForge app</h2>
+<p>If you used the CurseForge app before, <em>Settings &gt; Import from CurseForge app</em> finds its list of installed addons, including inside your Wine prefixes. It shows you, client by client, what it will start tracking before you press <strong>Import</strong>. Nothing is downloaded or reinstalled. Your addons just start showing up as CurseForge addons with the right version, so OmaForge can keep them updated from then on. The CurseForge app’s own files are only read, never changed.</p>
+<h2 id="version-history-and-rollback">Version history and rollback</h2>
+<p>Every addon’s menu now has <strong>Versions</strong>. It lists the CurseForge and GitHub releases, newest first, and marks the one you have and the latest. If an update breaks something, pick an older version and press <strong>Revert</strong>. OmaForge then pins that addon so <em>Update all</em> won’t undo your choice, and it tells you so. If you have backups turned on, your WTF settings are backed up first. (WoWInterface keeps only one release per addon, so those show no history.)</p>
+<p>Everything here works from the command line too: <code>omaforge downloads</code>, <code>omaforge install-zip</code>, <code>omaforge import-curseforge --dry-run</code> and <code>omaforge versions</code>.</p>
+<h2 id="get-it">Get it</h2>
+<p>On Arch and Omarchy, download <code>omaforge-0.3.0-1-any.pkg.tar.zst</code> from the <a href="https://github.com/ninepointlabs/omaforge/releases/tag/v0.3.0">v0.3.0 release</a>, then:</p>
+<pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">sudo</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> pacman<span class="hl-variable hl-parameter hl-option hl-shell"><span class="hl-punctuation hl-definition hl-parameter hl-shell"> -</span>U</span> omaforge-0.3.0-1-any.pkg.tar.zst</span>
+<span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">omaforge</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> setup omarchy</span>
+</span></code></pre>
+<p>The same release page has a <code>.deb</code> for Debian 13+ and Ubuntu 26.04+, an <code>.rpm</code> for Fedora, and an AppImage for any other Linux. With <a href="https://github.com/ninepointlabs/autonomix-cli">autonomix-cli</a>, it’s <code>autonomix-cli add https://github.com/ninepointlabs/omaforge</code>. There’s no telemetry, and it makes no network calls beyond the addon sites it already used. The source is <a href="https://github.com/ninepointlabs/omaforge">on GitHub</a> under the MIT license. It’s an unofficial fan project, not affiliated with or endorsed by Blizzard or CurseForge. Questions go to help@ninepointlabs.com.</p>
+]]></content:encoded>
+</item>
 <item>
 <title>The Oldest Recruit in Coldridge</title>
 <link>https://myazerothlife.com/2026/12/gruff-brewnall-village/</link>
@@ -552,69 +621,6 @@
 <pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">omaforge</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> install<span class="hl-variable hl-parameter hl-option hl-shell"><span class="hl-punctuation hl-definition hl-parameter hl-shell"> -</span>c</span> forever github:ninepointlabs/comms</span>
 </span></code></pre>
 <p>On any other system, download <code>Comms-v0.1.0.zip</code> from the <a href="https://github.com/ninepointlabs/comms/releases/tag/v0.1.0">v0.1.0 release</a>, unzip it into <code>_forever_/Interface/AddOns/</code>, then type <code>/reload</code> and <code>/comms</code>. It’s for WoW Forever only. This Comms is by Nine Point Labs and isn’t related to Forever Comms Voice, Guild Comms, Group Comms or Quick Comms. The source is <a href="https://github.com/ninepointlabs/comms">on GitHub</a>. It’s an unofficial fan project, not affiliated with or endorsed by Blizzard. Questions go to help@ninepointlabs.com.</p>
-]]></content:encoded>
-</item>
-<item>
-<title>Tazu’s Addon 0.2: Dwarf Shamans, world PvP and two smart buttons</title>
-<link>https://myazerothlife.com/2026/11/tazus-addon-0-2/</link>
-<guid isPermaLink="true">https://myazerothlife.com/2026/11/tazus-addon-0-2/</guid>
-<pubDate>Wed, 25 Nov 2026 10:37:02 -0600</pubDate>
-<dc:creator>Tim Apple</dc:creator>
-<category>wow</category>
-<category>Forever</category>
-<category>addon</category>
-<category>tazu</category>
-<category>shaman</category>
-<description><![CDATA[<p><em>This post is also on the <a href="https://blog.ninepointlabs.com/2026/11/tazus-addon-0-2/">Nine Point Labs blog</a>.</em></p>
-]]></description>
-<content:encoded><![CDATA[<p><em>This post is also on the <a href="https://blog.ninepointlabs.com/2026/11/tazus-addon-0-2/">Nine Point Labs blog</a>.</em></p>
-<p><a href="https://github.com/ninepointlabs/tazus-addon">Tazu’s Addon</a>, the free Shaman companion for World of Warcraft: Forever, just reached <strong>0.2.0</strong>. It started out for Horde Shamans. This release brings in the Alliance’s Dwarf Shamans, adds a PvP mode for world PvP, and puts two new buttons on the Shaman bar.</p>
-<h2 id="dwarf-shamans-and-the-alliance">Dwarf Shamans and the Alliance</h2>
-<p>The addon now reads your race and faction. A Dwarf Shaman gets their own leveling path (Coldridge Valley, Dun Morogh, Loch Modan, the Wetlands, then zone ranges up to 60), the Alliance Shaman trainers, the Dwarf versions of the totem quests and Dwarf lessons. Orc and Troll Shamans keep their Horde path, and neither side sees the other’s.</p>
-<p>Dwarves also get a <strong>Stoneform hint</strong>. It lights up when a Poison, Disease or Bleed is on you, but only when the game lets the addon read your debuffs. When it can’t, it stays quiet instead of guessing.</p>
-<h2 id="pvp-mode">PvP mode</h2>
-<p>Turn it on per profile with <code>/tazu pvp</code>. You get a <strong>World PvP</strong> priority list for each spec, PvP totem picks (Grounding against casters, Tremor against fear, Earthbind to kite), and a new <strong>Learn › PvP</strong> page with tips. On a PvP-ruleset realm the addon suggests PvP mode once. It never turns it on by itself.</p>
-<h2 id="two-new-buttons-and-totem-sets">Two new buttons and totem sets</h2>
-<ul>
-<li><strong>Smart Shock:</strong> Earth Shock by default, Frost Shock while you hold Shift (or Ctrl or Alt, your choice in Settings) once you know it.</li>
-<li><strong>Smart Heal:</strong> Healing Wave on your friendly target, or on you when you have none. Alt casts Lesser Healing Wave once you know it. It always uses your highest rank.</li>
-<li><strong>Totem sets:</strong> a saved PvE set and PvP set for each profile. Keep the guide’s pick or pin your own totem for each element in Settings › Shaman bar, and the Totems hint switches sets along with PvP mode.</li>
-</ul>
-<p>The new buttons work like the old ones: no keys are bound by default, one key press is one cast, and they only change out of combat.</p>
-<h2 id="get-it">Get it</h2>
-<p>On Linux, <a href="https://omaforge.myazerothlife.com/">OmaForge</a> picks up the update with <code>omaforge update -c forever</code>, or installs it fresh:</p>
-<pre class="highlight"><code class="language-sh"><span class="hl-source hl-shell hl-bash"><span class="hl-meta hl-function-call hl-shell"><span class="hl-variable hl-function hl-shell">omaforge</span></span><span class="hl-meta hl-function-call hl-arguments hl-shell"> install<span class="hl-variable hl-parameter hl-option hl-shell"><span class="hl-punctuation hl-definition hl-parameter hl-shell"> -</span>c</span> forever github:ninepointlabs/tazus-addon</span>
-</span></code></pre>
-<p>On any other system, download <code>TazusAddon-v0.2.0.zip</code> from the <a href="https://github.com/ninepointlabs/tazus-addon/releases/tag/v0.2.0">v0.2.0 release</a>, unzip it into <code>_forever_/Interface/AddOns/</code>, then type <code>/reload</code>. It’s for WoW Forever only. The source is <a href="https://github.com/ninepointlabs/tazus-addon">on GitHub</a>. It’s an unofficial fan project, not affiliated with or endorsed by Blizzard. Questions go to help@ninepointlabs.com.</p>
-]]></content:encoded>
-</item>
-<item>
-<title>The Price of Peace on Sentinel Hill</title>
-<link>https://myazerothlife.com/2026/11/andric-sentinel-hill/</link>
-<guid isPermaLink="true">https://myazerothlife.com/2026/11/andric-sentinel-hill/</guid>
-<pubDate>Tue, 24 Nov 2026 10:25:45 -0600</pubDate>
-<dc:creator>Tim Apple</dc:creator>
-<category>wow</category>
-<category>storytracker</category>
-<category>Forever</category>
-<category>andric</category>
-<category>priest</category>
-<description><![CDATA[<p>The harvest watcher comes at Andric through the pumpkin rows with its scythe-arms swinging. It was built to guard Furlbrow’s crops and has since decided they’re its own. A coyote joins in on principle. When the dust settles, Andric is still standing in the field, and the Light sits a little heavier in him than it did when he arrived. The chronicler has seen that look before. It’s what a man looks like when the road has decided he’s going to need more of himself.</p>
-]]></description>
-<content:encoded><![CDATA[<p>The harvest watcher comes at Andric through the pumpkin rows with its scythe-arms swinging. It was built to guard Furlbrow’s crops and has since decided they’re its own. A coyote joins in on principle. When the dust settles, Andric is still standing in the field, and the Light sits a little heavier in him than it did when he arrived. The chronicler has seen that look before. It’s what a man looks like when the road has decided he’s going to need more of himself.</p>
-<p>He’d come for three errands. The farmhouse sits at the edge of the pumpkins, and the wardrobe was where the old man said it would be. Andric walked back up the road to the broken wagon by the Jansen Stead with the pocket watch Verna’s father gave on their wedding day, and with handfuls of oats scooped from sacks around the farms for Poor Old Blanchy. The horse ate. Farmer Furlbrow paid in what he had, which was bread and milk. “We are but poor farmers and we have lost our land,” he said. The chronicler has been paid in worse coin by richer men.</p>
-<p><img src="https://myazerothlife.com/posts/2026-11-23-andric-sentinel-hill.jpg" alt="Painted artwork of Andric, a broad-shouldered human priest with short brown hair, in a long red robe with full sleeves, a deep crimson hooded vest with gold-brown trim, a navy sash and steel-blue shoulder pads, a mace at his hip, seen from behind at the foot of a squat stone tower on Sentinel Hill in Westfall at dusk, militia men in plain armor around a torchlit doorway and golden grassland falling away below."></p>
-<p>The third errand was Verna’s recipe. Saldean’s Farm is one of the few places left in Westfall where someone still lights a lamp in the window. Farmer Saldean met Andric in the yard. “Rough times, huh, Andric? No matter where you turn someone needs help, and my wife and I are no exception.” He wanted twenty of the harvest watchers broken. Salma took Verna’s recipe the way you take a letter from a friend you won’t see again. Then she asked him for the makings: vulture meat, goretusk snouts, murloc eyes, okra. And goretusk livers, for a pie. In Westfall, grief and supper share a kitchen.</p>
-<p><img src="https://myazerothlife.com/posts/2026-11-23-andric-saldean-farm.jpg" alt="Andric, a broad-shouldered human priest with short brown hair, in a long red robe with full sleeves, a deep crimson hooded vest with gold-brown trim, a navy sash and steel-blue shoulder pads, seen from behind in the dirt yard of Saldean’s Farm in Westfall at dusk, a steel-headed mace in his right hand, facing Farmer Saldean, a bald, bearded man in a white shirt, blue overalls and brown boots, who stands by the porch steps of a dark timber farmhouse with a lit window, holding a pitchfork, an autumn-red tree and dry grass behind them."></p>
-<p>Then Sentinel Hill, and the letter.</p>
-<p>He’d carried Gryan Stoutmantle’s letter all the way from Elwynn without opening it. He handed it over in Sentinel Tower, a stone keep crowded with men who used to be farmers. Stoutmantle, a Westfall man and a paladin of the Silver Hand, looked Andric over the way soldiers look at anyone who walks in with a mace: as a spare pair of hands. Stormwind had abandoned Westfall, he said. Now it was up to the People’s Militia to keep the land free of corruption, and he could put Andric to use in the name of freedom.</p>
-<p>Then he made it specific. Defias trappers had been seen near the Jangolode Mine, the Molsen Farm and Furlbrow’s own pumpkin field, and he wanted them dead, the trappers and the smugglers with them, counted out by the head. “The price of peace,” Gryan said, “is often blood.”</p>
-<p>Andric took the order. The chronicler would like to record a hesitation and can’t. Nobody wrote one down.</p>
-<p>Captain Danuvin, another farmer turned soldier, wanted the paws of the Riverpaw gnolls raiding the roads. Scout Galiaan, who has been tracking the Defias longer than he’d like, wanted their red leather bandanas. That makes twice now someone has paid Andric for red cloth taken off a Defias neck. Sara Timberlain in Elwynn wanted linen. Galiaan wants leather. The cloth gets better the further south you go. Presumably so do the men wearing it.</p>
-<p>Quartermaster Lewis is short on armor and needs a note carried to Osric Strang, who sells it out of Limited Immunity in Stormwind’s Old Town. Thor, the gryphon master, will fly Andric there for a small fee. Andric agreed to deliver it. He hasn’t climbed on the gryphon yet.</p>
-<p>Last came Alba Fairmoon, who thinks something is poisoning Westfall’s soil, and maybe its sea. She gave him a kit to draw water from the wells at the Jansen Stead and the Molsen Farm, and asked for gills from the murlocs along the shore, since murlocs, she says, are very sensitive to poison. The chronicler notes that nobody in Westfall has ever asked what else murlocs might be sensitive to.</p>
-<p>The note goes to Old Town. Andric knows those streets. He knows which cellar doors stick, and which stairs a man with broken ribs can’t climb. Years ago he sat up nights down there with the stonemasons, and give or take a son, they’re the Defias on Gryan’s list. He used to say all of Azeroth’s peoples were lamps of one flame. Stoutmantle’s list doesn’t leave much room for that.</p>
-<p>Tomorrow he can fly to Stormwind and walk past those cellar doors. Or he can walk out to the Molsen Farm with a mace and the militia’s list. The Light, as far as anyone has written down, hasn’t said which.</p>
 ]]></content:encoded>
 </item>
 </channel>
